@@ -1,0 +1,2 @@
+cdn.collapseloader.org
+auth.collapseloader.org
